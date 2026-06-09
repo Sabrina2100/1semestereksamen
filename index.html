@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <title>portfolie</title>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <button class="burger-menu">☰</button>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="portfolie.html">Portfolie</a></li>
+          <li><a href="ommig.html">Om mig</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <h2>Velkommen til</h2>
+          <h1>Sabrina's portfolie</h1>
+          <div class="div">
+            <a href="portfolie.html" class="hero-btn">Se portfolio</a>
+          </div>
+        </div>
+
+        <img class="hero-image" src="forside.JPG" alt="et billede af sabrina" />
+      </section>
+
+      <section class="projects">
+        <h1 class="projects-title">Udvalgte projekter</h1>
+
+        <div class="project-card">
+          <img class="project-image" src="studiestarts.png" alt="studiestartsprøven" />
+
+          <div class="project-content">
+            <h2>Grundlæggende web</h2>
+            <h3>Tema 2</h3>
+
+            <p>I studiestartsprøven udviklede jeg et responsivt website ud fra et wireframe og layoutdiagram med fokus på HTML, CSS og desktoptilpasning.</p>
+
+            <a class="project-btn" href="tema2.html">Se tema 2</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img class="project-image" src="ux2.png" alt="emnesite" />
+
+          <div class="project-content">
+            <h2>Grundlæggende UX/UI</h2>
+            <h3>Tema 3</h3>
+
+            <p>Design af digitale løsninger gennem research, skitsering og prototyping.</p>
+
+            <a class="project-btn" href="tema3.html">Se tema 3</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img class="project-image" src="emergency.png" alt="Emergencysite" />
+
+          <div class="project-content">
+            <h2>Brugergrænseflader</h2>
+            <h3>Tema 4</h3>
+
+            <p>Fokus på brugergrænseflader, JavaScript og interaktive weboplevelser.</p>
+
+            <a class="project-btn" href="tema4.html">Se tema 4</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>Sabrina Kier Chodklay 2026</footer>
+    <script>
+      const burger = document.querySelector(".burger-menu");
+      const navLinks = document.querySelector(".nav-links");
+
+      burger.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>

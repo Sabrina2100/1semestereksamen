@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <title>portfolie</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <button class="burger-menu">☰</button>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="portfolie.html">Portfolie</a></li>
+          <li><a href="ommig.html">Om mig</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="h1">Brugergrænsefladeudvikling</h1>
+      <h2>Adobe, CSS og JavaScript.</h2>
+
+      <img class="hero-image" src="tema4forside.jpg" alt="brugergrænseflader" />
+
+      <section class="content-box">
+        <h2>Tema 4</h2>
+
+        <p>
+          I dette tema lærte jeg om brugergrænsefladedesign, som blandt andet handler om det visuelle udtryk, navigation og de funktioner, der hjælper brugeren med at finde rundt på en hjemmeside. Samtidig begyndte jeg at arbejde med JavaScript, som
+          jeg senere brugte i projektet "Emergency Site". Her fik jeg erfaring med at gøre hjemmesiden mere interaktiv ved at tilføje funktioner til knapper og skabe forskellige effekter. Jeg lærte også, hvordan man kan registrere og reagere på
+          brugerens handlinger på siden ved hjælp af JavaScript.
+        </p>
+
+        <h3>Hvad lærte jeg?</h3>
+
+        <ul>
+          <li>Arbejdet med planlægning, design og udvikling af digitale produkter.</li>
+          <li>Opnået forståelse for brugernes behov gennem forskellige former for brugertests.</li>
+          <li>Anvendt feedback til at forbedre design, funktionalitet og brugeroplevelse.</li>
+          <li>Lært at benytte relevante teknologier og værktøjer til udvikling af interaktive brugergrænseflader.</li>
+          <li>Produceret og struktureret digitalt indhold med fokus på brugervenlighed.</li>
+          <li>Inddraget overvejelser om tilgængelighed, bæredygtighed og etik i designprocessen.</li>
+        </ul>
+      </section>
+
+      <section class="content-box">
+        <h2>Emergency site</h2>
+
+        <p>
+          I dette forløb skulle jeg udvikle en hjemmeside med fokus på en nødsituation efter eget valg. Som en del af opgaven designede jeg en infografik i Adobe, som jeg efterfølgende implementerede på hjemmesiden. Ved hjælp af JavaScript gjorde jeg
+          infografikken interaktiv, så brugeren kunne få en mere engagerende oplevelse.
+        </p>
+
+        <p>
+          Derudover udviklede jeg en formular til indsamling af relevante oplysninger og designede en forside med fokus på et overskueligt layout og nem navigation. Undervejs arbejdede jeg løbende med at justere og forbedre hjemmesidens design og
+          funktioner for at skabe en bedre brugeroplevelse.
+        </p>
+
+        <img class="project-image-large" src="emergency.png" alt="Emergencysite" />
+      </section>
+
+      <section class="content-box">
+        <h2>Arbejdsproces</h2>
+
+        <h3>Brainstorming og ideudvikling</h3>
+
+        <p>
+          I starten af projektet arbejdede jeg med at udvikle idéen til mit Emergency Site. Opgaven gav mulighed for at vælge mellem mange forskellige nødsituationer, og efter en række overvejelser besluttede jeg mig for at fokusere på en ny istid.
+          For at visualisere mine idéer begyndte jeg at udvikle en infografik ved hjælp af Adobe Firefly. Samtidig brugte jeg Figma til at samle inspiration, opbygge moodboards og udarbejde prototyper. Dette gav mig et bedre overblik over projektets
+          retning og gjorde det lettere at strukturere designprocessen.
+        </p>
+
+        <h3>Javascript og forms</h3>
+
+        <p>
+          I dette forløb blev jeg introduceret til JavaScript, som gjorde det muligt at tilføje mere funktionalitet og interaktivitet til min hjemmeside. Jeg lærte blandt andet, hvordan man kan reagere på brugerens handlinger ved hjælp af events, og
+          hvordan JavaScript kan bruges til at gøre elementer på siden mere dynamiske. Denne viden brugte jeg til at gøre mine infografikker interaktive, så brugeren kunne få adgang til information på en mere engagerende måde.
+        </p>
+
+        <p>
+          Derudover arbejdede jeg med webformularer og lærte, hvordan man opbygger og implementerer forms i HTML. Formålet var at give brugerne mulighed for at indtaste relevante oplysninger, som kunne være nyttige i forbindelse med den nødsituation,
+          hjemmesiden omhandlede. Jeg arbejdede også med at strukturere formularerne, så de var nemme at udfylde og overskuelige at navigere i.
+        </p>
+
+        <p>
+          Gennem arbejdet med JavaScript og formularer fik jeg en større forståelse for, hvordan man kan skabe en mere interaktiv og brugervenlig hjemmeside. Samtidig lærte jeg, hvordan forskellige teknologier kan kombineres for at forbedre både
+          funktionalitet og brugeroplevelse.
+        </p>
+
+        <h2>Se mit færdige resultat og min proces</h2>
+
+        <a class="cta-btn" href="https://sabrina2100.github.io/emergencysite/"> Emergencysite opgave </a>
+
+        <a class="cta-btn" href="https://www.figma.com/board/rngsLM6uot108DfNr4j5mf/Emergency-site?node-id=0-1&t=KEcpzioe5xV2dPQq-1"> Figma </a>
+
+        <a class="cta-btn" href="portfolie.html"> Tilbage </a>
+      </section>
+    </main>
+    ```
+
+    <footer>Sabrina Kier Chodklay 2026</footer>
+    <script>
+      const burger = document.querySelector(".burger-menu");
+      const navLinks = document.querySelector(".nav-links");
+
+      burger.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>

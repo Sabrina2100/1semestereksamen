@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <title>portfolie</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <button class="burger-menu">☰</button>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="portfolie.html">Portfolie</a></li>
+          <li><a href="ommig.html">Om mig</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="h1">Grundlæggende indhold</h1>
+      <h2>Redesign af et virksomhedssite</h2>
+
+      <img class="hero-image" src="tema5forside.png" alt="Redesign" />
+
+      <section class="content-box">
+        <h2>Tema 5</h2>
+
+        <p>
+          I dette gruppeprojekt arbejdede vi med at redesigne en eksisterende virksomheds hjemmeside med fokus på at forbedre både brugeroplevelsen og det visuelle udtryk. Som gruppe analyserede vi den nuværende hjemmeside for at identificere
+          områder, der kunne optimeres, og på baggrund af vores undersøgelser udviklede vi et nyt designforslag.
+        </p>
+
+        <p>
+          Gennem projektet anvendte vi de metoder og værktøjer, som vi havde arbejdet med i løbet af semesteret, herunder research, prototyper og brugertests. Målet var at skabe en mere moderne og brugervenlig hjemmeside, der gjorde det lettere for
+          brugerne at navigere og finde relevant information, samtidig med at designet afspejlede virksomhedens identitet på en mere tydelig måde.
+        </p>
+
+        <h2>Hvad lærte jeg?</h2>
+
+        <ul>
+          <li>Deltog i vurderingen af en eksisterende hjemmeside for at finde områder med forbedringspotentiale.</li>
+          <li>Arbejdede med hele designprocessen fra informationsindsamling og idéudvikling til færdigt design.</li>
+          <li>Udviklede løsninger med fokus på, at hjemmesiden fungerer på både computer, tablet og mobil.</li>
+          <li>Bidrog til dokumentation af arbejdsprocessen samt præsentation af projektets resultater.</li>
+          <li>Anvendte research og designmetoder til at skabe en mere brugervenlig digital løsning.</li>
+          <li>Indgik i et gruppesamarbejde, hvor vi løbende evaluerede og videreudviklede vores designforslag.</li>
+        </ul>
+      </section>
+
+      <section class="content-box">
+        <h2>Ejby Tandlægehus</h2>
+
+        <p>
+          I dette gruppeprojekt samarbejdede vi om at undersøge en virksomheds digitale tilstedeværelse og vurdere dens nuværende hjemmeside. Opgaven gik ud på enten at videreudvikle en eksisterende løsning eller designe et helt nyt website, hvis
+          virksomheden ikke allerede havde et. På baggrund af vores analyse udarbejdede vi forslag til forbedringer med fokus på design, funktionalitet og brugeroplevelse. Formålet var at skabe en mere moderne og brugervenlig løsning, som i højere
+          grad understøttede virksomhedens behov og identitet.
+        </p>
+
+        <p>
+          Efter at have undersøgt forskellige muligheder valgte vi at arbejde med Ejby Tandlægehus. Selvom hjemmesiden fungerede teknisk, og de vigtigste oplysninger var tilgængelige, vurderede vi, at der var potentiale for forbedringer af det
+          visuelle udtryk. Designet fremstod noget forældet og gav ikke det mest moderne eller professionelle indtryk. Derudover oplevede vi, at forsiden præsenterede brugeren for mange informationer på én gang, hvilket kunne gøre det svært hurtigt
+          at danne sig et overblik. Derfor valgte vi at fokusere på at skabe et mere overskueligt og nutidigt design med en tydeligere struktur og bedre brugeroplevelse.
+        </p>
+
+        <img class="project-image-large" src="ejby.png" alt="ejbytandlæge" />
+      </section>
+
+      <section class="content-box">
+        <h2>Arbejdsproces</h2>
+
+        <p>
+          Da vi havde besluttet os for, hvilken virksomhed vi ville arbejde med, begyndte vi at planlægge projektforløbet. Til dette brugte vi Trello, hvor vi oprettede en oversigt over de opgaver, der skulle løses. Opgaverne blev fordelt mellem
+          gruppemedlemmerne, så alle havde et klart ansvarsområde, og vi fulgte løbende op på vores fremdrift gennem statusmøder både i undervisningen og i vores egen arbejdstid.
+        </p>
+
+        <p>
+          Til udviklingen af hjemmesiden benyttede vi GitHub som fælles platform til versionsstyring og samarbejde. I starten oplevede vi nogle udfordringer med at arbejde flere personer på det samme projekt samtidig, da vi endnu ikke havde fuldt
+          styr på arbejdsprocesserne i GitHub. Med hjælp fra undervisere og tutorer lærte vi at anvende pull- og push-funktionerne korrekt, hvilket gjorde samarbejdet langt mere effektivt. Herefter kunne vi løbende dele vores ændringer og opdatere
+          projektet uden at skabe konflikter i koden.
+        </p>
+
+        <h2>Se mit færdige resultat og min proces</h2>
+        <img class="project-image-large" src="redesign2.png" alt="færdige resultat" />
+
+        <a class="cta-btn" href="https://sabrina2100.github.io/tema5/"> Virksomhedssite </a>
+
+        <a class="cta-btn" href="https://www.figma.com/board/xxt8bCsmB9JNJNNvYltO6y/Tandl%C3%A6ge-2?node-id=0-1&t=ao90NKpaL5q2VLWl-1"> Figma </a>
+
+        <a class="cta-btn" href="https://trello.com/b/1N5IJW2t/scrum-board"> Scrum-board </a>
+
+        <a class="cta-btn" href="portfolie.html"> Tilbage </a>
+      </section>
+    </main>
+    ```
+
+    <footer>Sabrina Kier Chodklay 2026</footer>
+    <script>
+      const burger = document.querySelector(".burger-menu");
+      const navLinks = document.querySelector(".nav-links");
+
+      burger.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>

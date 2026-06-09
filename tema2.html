@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <title>portfolie</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <button class="burger-menu">☰</button>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="portfolie.html">Portfolie</a></li>
+          <li><a href="ommig.html">Om mig</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1 class="h1">Studiestartsprøven</h1>
+        <h2 class="h2">HTML og CSS</h2>
+      </section>
+      <img class="hero-image" src="tema2.jpg" alt="billede af en computer" />
+
+      <section class="content-box">
+        <h2>Tema 2</h2>
+        <p>
+          I dette tema blev jeg introduceret til de grundlæggende principper inden for webudvikling. Jeg arbejdede med at strukturere indhold ved hjælp af HTML og skabe et visuelt udtryk med CSS. Gennem projektet opnåede jeg en forståelse for
+          semantisk markup og lærte, hvordan man udvikler en responsiv hjemmeside, der fungerer på tværs af forskellige enheder.
+        </p>
+
+        <h3>Hvad lærte jeg?</h3>
+
+        <ul>
+          <li>Opbygning og strukturering af indhold med HTML</li>
+          <li>Styling og layoutdesign ved hjælp af CSS</li>
+          <li>Udvikling af responsive hjemmesider til forskellige skærmstørrelser</li>
+          <li>Anvendelse af semantiske HTML-tags for at forbedre tilgængelighed og struktur</li>
+        </ul>
+      </section>
+
+      <section class="content-box">
+        <h2>Studiestartsprøven</h2>
+
+        <p>
+          I studiestartsprøven byggede vi videre på det, vi havde lært i de første uger af semesteret. Opgaven bestod i at videreudvikle vores mobilsite, så det også fungerede på desktop. Websitet blev opbygget ud fra det udleverede wireframe og
+          layoutdiagram og består af fem sider med et sammenhængende design. Jeg arbejdede med at tilføje farver, vælge skrifttyper og tilpasse layoutet, så det fulgte de opstillede krav. Undervejs oplevede jeg særligt udfordringer med at forstå og
+          anvende CSS Grid. Det tog tid at få styr på, men gennem øvelse og fejlfinding lykkedes det mig at implementere det korrekt og færdiggøre projektet.
+        </p>
+
+        <img class="project-image-large" src="studiestarts.png" alt="studiestartsprøven" />
+      </section>
+
+      <section class="content-box">
+        <h2>Arbejdsproces</h2>
+
+        <h3>Uge 1-2: Introduktion til webudvikling</h3>
+
+        <p>
+          I starten af semesteret blev jeg introduceret til de grundlæggende værktøjer og arbejdsmetoder inden for webudvikling. En af de første ting, jeg lærte, var at opbygge en overskuelig mappestruktur, så projekter og filer er nemme at finde og
+          arbejde med gennem hele uddannelsen.
+        </p>
+
+        <p>
+          Herefter arbejdede jeg med HTML og CSS, hvor jeg lærte at opbygge indhold på en hjemmeside og tilpasse det visuelle udtryk. For at omsætte teorien til praksis udviklede jeg et mobilsite med udgangspunkt i et udleveret indhold. Formålet var
+          at få erfaring med de grundlæggende principper inden for struktur, opbygning og styling af websider.
+        </p>
+
+        <h3>Uge 2-3: Layout og semantisk opbygning</h3>
+
+        <p>
+          I de følgende uger arbejdede jeg med planlægning og strukturering af hjemmesider. Her blev jeg introduceret til wireframes, som bruges til at visualisere en sides opbygning og skabe et overblik over indhold og funktioner, inden
+          udviklingsarbejdet påbegyndes.
+        </p>
+
+        <p>
+          Derudover lærte jeg at anvende grid-systemer til at skabe et mere organiseret og fleksibelt layout. Samtidig arbejdede jeg med semantisk HTML, hvor fokus var på at vælge de mest passende elementer til indholdet. Dette bidrager til en mere
+          struktureret kode og forbedrer både tilgængeligheden og brugeroplevelsen.
+        </p>
+
+        <h2>Se mit færdige resultat og min proces</h2>
+
+        <a class="cta-btn" href="https://sabrina2100.github.io/Mobilsite-opgave/">Mobilsite</a>
+
+        <a class="cta-btn" href="https://sabrina2100.github.io/studiestarts-aflvering/">Studiestartsprøven</a>
+        <a class="cta-btn" href="portfolie.html">Tilbage</a>
+      </section>
+    </main>
+    ```
+
+    <footer>Sabrina Kier Chodklay 2026</footer>
+    <script>
+      const burger = document.querySelector(".burger-menu");
+      const navLinks = document.querySelector(".nav-links");
+
+      burger.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>

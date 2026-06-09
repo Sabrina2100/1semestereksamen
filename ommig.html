@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <title>portfolie</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <button class="burger-menu">☰</button>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="portfolie.html">Portfolie</a></li>
+          <li><a href="ommig.html">Om mig</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="grid1-1">
+        <section class="about">
+          <img class="about-image" src="1.jpeg" alt="Portræt af Sabrina" />
+
+          <h2>Hvem er jeg?</h2>
+          <h1>Sabrina Chodklay</h1>
+        </section>
+        <section>
+          <div class="about-box">
+            <p>
+              Første semester har givet mig indsigt i de mange forskellige områder, der indgår i udviklingen af digitale produkter. Jeg har arbejdet med både design, programmering og brugeroplevelse gennem en række projekter, hvor teori og praksis
+              blev kombineret. Undervejs har jeg opnået erfaring med at udvikle hjemmesider, udarbejde prototyper og skabe visuelle løsninger, der tager udgangspunkt i brugernes behov.
+            </p>
+            <p>
+              Gennem semesteret har jeg desuden fået en bedre forståelse for hele processen fra idéudvikling og research til færdigt produkt. Jeg har lært at anvende forskellige design- og udviklingsværktøjer samt at arbejde struktureret med
+              feedback, test og løbende forbedringer. Derudover har samarbejdet i gruppeprojekter styrket mine evner inden for kommunikation, planlægning og fælles problemløsning.
+            </p>
+            <p>Samlet set har første semester givet mig et solidt fundament inden for multimediedesign og gjort mig mere bevidst om, hvordan design og teknologi kan kombineres for at skabe brugervenlige digitale løsninger.</p>
+            <p>
+              Når jeg ikke arbejder med design og udvikling, elsker jeg at rejse til Thailand, hvor jeg har mine rødder. Jeg trives bedst i varmt vejr med en iskaffe i hånden og nyder at opleve nye steder, kulturer og mennesker. Jeg er en social
+              person, der elsker at være sammen med andre, men jeg sætter også pris på at kunne trække stikket og lade op, når der er brug for det. Derudover har sæler en helt særlig plads i mit hjerte. I fremtiden drømmer jeg om et arbejde, hvor
+              dagene ikke ligner hinanden, og hvor jeg får mulighed for at være kreativ, udvikle nye idéer og skabe løsninger, der gør en forskel.
+            </p>
+            <p>Du kan se mit Figma dokument jeg har brugt til eksamen forneden så du kan se min proces.</p>
+            <a class="cta-btn" href="https://www.figma.com/board/KRo2PmJzEYU07gzpAtoAyF/1-semester-eksamen?node-id=0-1&t=1h3mWkDDriMSjBRz-1"> Figjam </a>
+            <a class="cta-btn" href="https://www.figma.com/design/FjowiK57I7zw6f6tpnozfg/1-semester-eksamen-prototype?node-id=0-1&t=zUoLspwEjJBkjP7O-1"> Prototyper </a>
+          </div>
+        </section>
+      </section>
+    </main>
+    <footer>Sabrina Kier Chodklay 2026</footer>
+    <script>
+      const burger = document.querySelector(".burger-menu");
+      const navLinks = document.querySelector(".nav-links");
+
+      burger.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <title>portfolie</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <button class="burger-menu">☰</button>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="portfolie.html">Portfolie</a></li>
+          <li><a href="ommig.html">Om mig</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="h1">Grundlæggende UX/UI</h1>
+      <h2>Introduktion til Adobe og Figma</h2>
+
+      <img class="hero-image" src="uxforside.jpeg" alt="uxforside" />
+
+      <section class="content-box">
+        <h2>Tema 3</h2>
+
+        <p>
+          I dette tema arbejdede jeg med designprocessen fra idé til færdig prototype. Der var særligt fokus på at forstå målgruppen og omsætte deres behov til konkrete designløsninger. Gennem research, skitsering og udvikling af prototyper i Figma
+          fik jeg erfaring med at planlægge og designe digitale brugeroplevelser.
+        </p>
+
+        <p>Forløbet gav mig en større forståelse for, hvordan et gennemtænkt design kan gøre et produkt både brugervenligt, visuelt tiltalende og nemt at navigere i.</p>
+
+        <h3>Hvad lærte jeg?</h3>
+
+        <ul>
+          <li>Fået indsigt i, hvordan design påvirker brugeroplevelsen</li>
+          <li>Lært at anvende Figma til planlægning og visualisering af idéer</li>
+          <li>Udarbejdet wireframes og klikbare prototyper</li>
+          <li>Testet designforslag og brugt feedback til at forbedre den endelige løsning</li>
+        </ul>
+      </section>
+
+      <section class="content-box">
+        <h2>Mit emnesite</h2>
+
+        <p>
+          I dette projekt arbejdede jeg med at udvikle et website om et selvvalgt emne. Jeg valgte et emne, som interesserede mig, men undervejs i processen blev jeg opmærksom på, at det begrænsede mine kreative muligheder mere, end jeg havde
+          forventet. For at sikre en god brugeroplevelse var det vigtigt at holde designet enkelt og fokuseret, da for mange visuelle elementer kunne fjerne opmærksomheden fra hjemmesidens formål.
+        </p>
+
+        <p>
+          Selvom jeg til tider ønskede større kreativ frihed, lærte jeg meget af udfordringen. Projektet gav mig en bedre forståelse for, hvordan design ikke kun handler om æstetik, men også om at skabe en løsning, der er funktionel, overskuelig og
+          målrettet brugernes behov.
+        </p>
+
+        <ul>
+          <li>Undersøgt emnet og arbejdet med idéudvikling</li>
+          <li>Udformet designforslag og klikbare prototyper i Figma</li>
+          <li>Omsat designet til et funktionelt website gennem kodning</li>
+          <li>Dokumenteret processen og de valg, der blev truffet undervejs</li>
+        </ul>
+
+        <img class="project-image-large" src="ux2.png" alt="emnesite" />
+      </section>
+
+      <section class="content-box">
+        <h2>Arbejdsproces</h2>
+
+        <h3>Uge 1: Grundlæggende arbejde med brugeroplevelse og visuelt design</h3>
+
+        <p>Temaet gav mig en forståelse for centrale UX/UI-principper og erfaring med at udvikle digitale løsninger. Samtidig lærte jeg at præsentere og begrunde de designvalg og arbejdsprocesser, der ligger bag et færdigt produkt.</p>
+
+        <p>
+          Som en del af projektet indsamlede jeg viden om emnet gennem research på forskellige online kilder. En anden mulighed kunne have været at inddrage relevante fagpersoner eller organisationer gennem interviews for at få et mere dybdegående
+          indblik.
+        </p>
+
+        <h3>Uge 2: Introduktion til brugertest</h3>
+
+        <p>Efter udviklingen af den første prototype blev der arbejdet med forskellige metoder til brugertest. Der blev blandt andet anvendt en fem-sekunders test, en tænke-højt test samt en spørgeskemaundersøgelse baseret på Likert-skalaen.</p>
+
+        <p>
+          Formålet med disse testmetoder var at undersøge, hvordan brugerne opfatter hjemmesiden, om de forstår dens funktion og budskab, samt om designet understøtter en god brugeroplevelse. Den indsamlede feedback blev efterfølgende brugt til at
+          identificere forbedringsmuligheder og optimere løsningen.
+        </p>
+
+        <h2>Se mit færdige resultat og min proces</h2>
+
+        <a class="cta-btn" href="https://sabrina2100.github.io/Emne-site2/"> Emnesite opgave </a>
+
+        <a class="cta-btn" href="https://www.figma.com/board/qUpGSgzGJOXicEQDYYP6mW/Projekter?node-id=0-1&t=CMWDzJ619HAG1xj1-1"> Figma </a>
+
+        <a class="cta-btn" href="portfolie.html"> Tilbage </a>
+      </section>
+    </main>
+    ```
+
+    <footer>Sabrina Kier Chodklay 2026</footer>
+    <script>
+      const burger = document.querySelector(".burger-menu");
+      const navLinks = document.querySelector(".nav-links");
+
+      burger.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>
